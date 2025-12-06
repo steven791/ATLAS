@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>ATLAS</title>
+</head>
+
+<body>
+    <canvas id="particle-canvas"></canvas>
+
+    <header>
+        <div class="logo"><span class="highlight-gold">A</span>TLAS</div>
+        <nav class="navbar">
+            <ul class="navbar-list">
+                <li><a href="#home" class="nav-link active" data-tab="home">Home</a></li>
+                <li><a href="#files" class="nav-link" data-tab="files">Files</a></li>
+                <li><a href="#databases" class="nav-link" data-tab="databases">Databases</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Login Modal -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <h2>System Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button id="login-btn">Access</button>
+            <p id="login-error" class="error-msg"></p>
+        </div>
+    </div>
+
+    <main>
+        <!-- Home Tab -->
+        <section id="home" class="tab-content active">
+            <div class="profile-card">
+                <div class="profile-left">
+                    <div class="profile-image-container">
+                        <!-- User image -->
+                        <div class="profile-image"></div>
+                        <div class="status-indicator"></div>
+                    </div>
+                    <h2 class="profile-name">MrLucid</h2>
+                    <p class="profile-title">[ FULLSTACK DEVELOPER ]</p>
+                </div>
+
+                <div class="profile-right">
+                    <div class="profile-header">
+                        <span class="views"><i class="eye-icon"></i> 87,215 VIEWS</span>
+                        <div class="icons">
+                            <span class="icon">☕</span> <!-- Java icon placeholder -->
+                            <span class="icon">🐍</span> <!-- Python icon placeholder -->
+                        </div>
+                    </div>
+
+                    <div class="profile-bio">
+                        <p><span class="highlight-gold">&gt;</span> Hello, I'm <span
+                                class="highlight-white">MrLucid</span>. I am a passionate developer with a
+                            knack for creating immersive web experiences. I have a global perspective and love to build
+                            tools that empower users.</p>
+                        <br>
+                        <p>During the day, I manage <span class="highlight-gold">complex systems</span>. In the digital
+                            world, I have over <span class="highlight-white">5 years</span> of experience. I developed
+                            popular <span class="highlight-gold">Web</span> & <span
+                                class="highlight-blue">Software</span> solutions, reaching <span
+                                class="highlight-green">thousands of users</span> and improving security standards.</p>
+                    </div>
+
+                    <div class="profile-stats">
+                        <div class="stat-box">
+                            <h3>5+</h3>
+                            <p>YEARS</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>WEB</h3>
+                            <p>NATIVE</p>
+                        </div>
+                        <div class="stat-box">
+                            <h3>JAVA</h3>
+                            <p>EXPERT</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Files Tab -->
+        <section id="files" class="tab-content">
+            <div class="profile-card system-card-container">
+                <div class="system-header">
+                    <h2>System Files</h2>
+                    <div class="action-bar">
+                        <button id="upload-btn" class="action-btn">Upload File</button>
+                    </div>
+                </div>
+                <div class="system-body">
+                    <div class="file-list" id="file-list">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Databases Tab -->
+        <section id="databases" class="tab-content">
+            <div class="profile-card system-card-container">
+                <div class="system-header">
+                    <h2>Active Databases</h2>
+                    <div class="action-bar">
+                        <button id="create-db-btn" class="action-btn">New Database</button>
+                    </div>
+                </div>
+                <div class="system-body">
+                    <div class="db-list" id="db-list">
+                        <!-- DBs will be injected here -->
+                        <div class="db-item">
+                            <span class="db-name">Main_Cluster_01</span>
+                            <span class="db-status online">ONLINE</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-icon"><i class="fab fa-discord"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p>&copy; 2025 MrLucid. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="index.js"></script>
+</body>
+
+</html>
